@@ -1,17 +1,20 @@
 package org.factoriaf5.rna_transcription;
 
-/**
- * Hello world!
- */
 public final class App {
     private App() {
     }
 
     /**
-     * Says hello to the world.
-     * @param args The arguments of the program.
+     * Punto de entrada de la aplicación.
+     * @param args argumentos de línea de comandos
      */
     public static void main(String[] args) {
-        System.out.println("Hello World!");
+        RnaTranscription transcription = new RnaTranscription();
+
+        String dna = "ACGTGGTCTTAA";
+        String rna = transcription.transcribe(dna);
+
+        System.out.println("DNA: " + dna);
+        System.out.println("RNA: " + rna);
     }
 }
