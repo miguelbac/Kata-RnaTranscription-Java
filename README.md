@@ -1,71 +1,22 @@
-# RNA Transcription
+# Kata RNA Transcription (Java)
 
-Welcome to RNA Transcription on Exercism's Java Track.
-If you need help running the tests or submitting your code, check out `HELP.md`.
+Este proyecto es una kata de **Exercism** implementada en **Java**, siguiendo principios **SOLID**.
 
-## Introduction
+## 🚀 Ejecución
 
-You work for a bioengineering company that specializes in developing therapeutic solutions.
+Compilar y ejecutar con Maven:
 
-Your team has just been given a new project to develop a targeted therapy for a rare type of cancer.
-
-~~~~exercism/note
-It's all very complicated, but the basic idea is that sometimes people's bodies produce too much of a given protein.
-That can cause all sorts of havoc.
-
-But if you can create a very specific molecule (called a micro-RNA), it can prevent the protein from being produced.
-
-This technique is called [RNA Interference][rnai].
-
-[rnai]: https://admin.acceleratingscience.com/ask-a-scientist/what-is-rnai/
-~~~~
-
-## Instructions
-
-Your task is determine the RNA complement of a given DNA sequence.
-
-Both DNA and RNA strands are a sequence of nucleotides.
-
-The four nucleotides found in DNA are adenine (**A**), cytosine (**C**), guanine (**G**) and thymine (**T**).
-
-The four nucleotides found in RNA are adenine (**A**), cytosine (**C**), guanine (**G**) and uracil (**U**).
-
-Given a DNA strand, its transcribed RNA strand is formed by replacing each nucleotide with its complement:
-
-- `G` -> `C`
-- `C` -> `G`
-- `T` -> `A`
-- `A` -> `U`
-
-## Source
-
-### Created by
-
-- @PaulNoth
-
-### Contributed to by
-
-- @aadityakulkarni
-- @alis0nc
-- @FridaTveit
-- @jmrunkle
-- @jsertel
-- @jtigger
-- @kytrinyx
-- @lemoncurry
-- @matthewmorgan
-- @McEileen
-- @msomji
-- @muzimuzhi
-- @sjwarner
-- @sjwarner-bp
-- @SleeplessByte
-- @Smarticles101
-- @sshine
-- @stkent
-- @vdemeester
-- @Zaldrick
-
-### Based on
-
-Hyperphysics - https://web.archive.org/web/20220408112140/http://hyperphysics.phy-astr.gsu.edu/hbase/Organic/transcription.html
+```bash
+mvn compile exec:java -Dexec.mainClass="org.factoriaf5.rna_transcription.App"
+```
+Ejemplo de salida:
+```bash
+DNA: ACGTGGTCTTAA
+RNA: UGCACCAGAAUU
+```
+## ✅ Tests
+Ejecutar los tests con:
+```bash
+mvn test
+```
+<img width="369" height="135" alt="image" src="https://github.com/user-attachments/assets/3b9a3658-1dd4-470a-b88c-8516e4d7aeb6" />
